@@ -1,6 +1,6 @@
 # Online Retail Data Visualization & Business Insights
 
-An end-to-end data analytics and visualization project completed as part of the **CodeAlpha Data Analytics Internship – Task 3**.
+An end-to-end data analytics and visualization project completed as part of the **CodeAlpha Data Analytics Internship – Data Visualization Task**.
 
 This project analyses the Online Retail dataset from the UCI Machine Learning Repository using Python and Tableau. It explores transaction data to understand revenue trends, customer purchasing behaviour, product performance and geographical sales distribution.
 
@@ -295,7 +295,7 @@ This project provided practical experience in:
 
 ---
 
-**Project:** CodeAlpha Data Analytics Internship – Task 3  
+**Project:** CodeAlpha Data Analytics Internship –  Data Visualization Task   
 **Domain:** Data Analytics & Visualization  
 **Tools:** Python, Tableau, Jupyter Notebook  
 **Repository:** [CodeAlpha_DataVisualization](https://github.com/yuvaneshsenthil2008-code/CodeAlpha_DataVisualization)
