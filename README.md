@@ -23,6 +23,25 @@ The analysis covers:
 - Product purchase quantity distribution.
 - International revenue distribution.
 
+  ---
+
+## Tableau Dashboard Previews
+
+### 1. Monthly Revenue Dashboard
+
+![Monthly Revenue Dashboard](outputs/Tableau%20Dashboards/tableau_01_monthly_revenue_dashboard.png)
+
+### 2. Country Revenue Dashboard
+
+![Country Revenue Dashboard](outputs/Tableau%20Dashboards/tableau_02_country_revenue_dashboard.png)
+
+### 3. Sales Performance Dashboard
+
+![Sales Performance Dashboard](outputs/Tableau%20Dashboards/tableau_03_sales_performance_dashboard.png)
+
+---
+
+
 ## 2. Dataset Description
 
 **Dataset:** Online Retail Dataset  
