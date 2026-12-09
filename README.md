@@ -1,33 +1,33 @@
 # Online Retail Data Visualization & Business Insights
 
-A data analytics and visualization project developed as part of the **CodeAlpha Data Analytics Internship – Task 3**.
+An end-to-end data analytics and visualization project completed as part of the **CodeAlpha Data Analytics Internship – Task 3**.
 
-This project explores an online retail dataset using Python and Tableau to identify sales trends, understand customer and product performance, and uncover meaningful business insights through visual analytics.
+This project analyses the Online Retail dataset from the UCI Machine Learning Repository using Python and Tableau. It explores transaction data to understand revenue trends, customer purchasing behaviour, product performance and geographical sales distribution.
+
+The project combines Python-based Exploratory Data Analysis (EDA), static and interactive visualizations, and interactive Tableau dashboards to communicate meaningful business findings.
 
 ---
 
 ## 1. Project Overview
 
-The objective of this project is to transform raw online retail transaction data into meaningful visualizations that help understand business performance.
+The project focuses on analysing historical online retail transactions to understand the business's sales performance and identify patterns in customer and product behaviour.
 
-The project combines Python-based exploratory analysis and visualization with interactive Tableau dashboards.
+Using Python, the dataset was cleaned, processed and explored to identify important sales trends. The findings were then presented through visualizations and Tableau dashboards.
 
-The analysis focuses on:
+The analysis covers:
 
 - Monthly revenue trends.
-- Sales performance across weekdays and hours.
-- Revenue distribution across countries.
-- Top-performing products.
-- High-value customers.
-- Product quantity distribution.
+- Revenue distribution across weekdays and hours.
+- Country-wise sales performance.
+- Top-performing products and customers.
+- Product purchase quantity distribution.
+- International revenue distribution.
 
 ## 2. Dataset Description
 
-**Dataset:** Online Retail Dataset
-
-**Source:** UCI Machine Learning Repository
-
-**Original file:** `Online Retail.xlsx`
+**Dataset:** Online Retail Dataset  
+**Source:** UCI Machine Learning Repository  
+**Original File:** `Online Retail.xlsx`
 
 The dataset contains transactional records from a UK-based online retail business.
 
@@ -42,122 +42,130 @@ The dataset contains transactional records from a UK-based online retail busines
 | CustomerID | Customer identification number |
 | Country | Customer's country |
 
-**Dataset statistics:**
+**Dataset Overview:**
 
 - Original records: 541,909
 - Attributes: 8
 - Date range: December 2010 – December 2011
-- Countries: Multiple international markets
+- Coverage: Multiple international markets
 
-## 3. Technologies Used
+## 3. Technologies and Tools
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
 | Python | Data analysis and processing |
-| Pandas | Data manipulation and cleaning |
+| Pandas | Data cleaning and manipulation |
 | NumPy | Numerical operations |
-| Matplotlib | Static visualizations |
+| Matplotlib | Static data visualizations |
 | Seaborn | Statistical visualizations |
 | Plotly | Interactive visualizations |
-| Jupyter Notebook | Analysis environment |
-| Tableau Public | Interactive dashboards |
+| Jupyter Notebook | Analysis and development environment |
+| Tableau Public | Interactive dashboard development |
 | Git & GitHub | Version control and project hosting |
 
 ## 4. Data Cleaning and Preparation
 
-The original dataset was examined to identify missing values, duplicate records, cancellations and invalid transactions.
+Before performing the analysis, the original dataset was inspected and processed to improve data quality and ensure meaningful sales calculations.
 
-The Python workflow included:
+The data preparation process included:
 
-1. Loading the Excel dataset using Pandas.
-2. Inspecting dataset dimensions and column data types.
-3. Identifying and removing 5,268 exact duplicate records.
-4. Identifying cancelled transactions using invoice numbers beginning with `C`.
-5. Identifying transactions with zero or negative quantities.
-6. Identifying transactions with zero or negative unit prices.
-7. Creating a working dataset for valid sales analysis.
-8. Creating a customer-specific dataset by excluding records with missing Customer IDs.
+- Loading the Excel dataset into Pandas.
+- Examining dataset dimensions, column types and missing values.
+- Removing 5,268 exact duplicate records.
+- Identifying cancelled transactions using invoice numbers beginning with `C`.
+- Identifying records containing zero or negative quantities.
+- Identifying records containing zero or negative unit prices.
+- Creating a cleaned working dataset for valid sales analysis.
+- Preparing a separate customer-level dataset by excluding records with missing Customer IDs.
 
-A new calculated column was created:
+A revenue column was calculated using:
 
 **Revenue = Quantity × UnitPrice**
 
-Additional date-based attributes were derived for monthly, weekday and hourly analysis.
+Additional date-related attributes, including month, weekday and hour, were extracted from `InvoiceDate` to support time-based analysis.
 
-Missing Customer IDs were retained for general sales analysis but excluded from customer-specific analysis.
+Records with missing Customer IDs were retained for general sales analysis wherever otherwise valid, but excluded from customer-specific analysis.
 
-## 5. Python Visualizations
+## 5. Python Analysis and Visualizations
 
-The following visualizations were developed using Python.
+Python was used to perform Exploratory Data Analysis and generate visualizations that highlight different aspects of retail performance.
 
-| No. | Visualization | Purpose |
+| No. | Visualization | Analytical Purpose |
 |---|---|---|
-| 01 | Monthly Revenue Trend | Understand monthly revenue changes |
-| 02 | Revenue by Weekday | Compare sales across weekdays |
+| 01 | Monthly Revenue Trend | Examine changes in revenue over time |
+| 02 | Revenue by Weekday | Compare sales performance across weekdays |
 | 03 | Hourly Sales Pattern | Identify peak sales hours |
-| 04 | Top 10 Countries by Revenue | Identify major revenue-generating countries |
-| 05 | Top 10 Countries Excluding UK | Examine international market performance |
-| 06 | Top 10 Products by Revenue | Identify best-performing products |
-| 07 | Top 10 Customers by Revenue | Identify high-value customers |
-| 08 | Quantity Distribution | Understand purchase quantity patterns |
-| 09 | Interactive Monthly Revenue | Explore monthly revenue interactively |
-| 10 | Global Revenue Distribution | Visualize international revenue distribution |
+| 04 | Top 10 Countries by Revenue | Identify major revenue-generating markets |
+| 05 | Top 10 Countries Excluding UK | Compare international market performance |
+| 06 | Top 10 Products by Revenue | Identify products contributing the most revenue |
+| 07 | Top 10 Customers by Revenue | Examine high-value customer contributions |
+| 08 | Quantity Distribution | Understand product purchase quantity patterns |
+| 09 | Interactive Monthly Revenue | Explore revenue trends interactively |
+| 10 | Global Revenue Distribution | Examine geographical revenue distribution |
 
-Static charts were exported as PNG images, while interactive visualizations were saved as HTML files.
+Static visualizations were exported as PNG files, while interactive Plotly visualizations were saved as HTML files.
 
 ## 6. Tableau Dashboards
 
-Three dashboards were developed using Tableau Public.
+Three interactive dashboards were developed using Tableau Public to present the analysis in a more accessible and consolidated format.
 
 ### Dashboard 1 – Monthly Revenue Dashboard
 
-Focuses on monthly revenue performance and provides a view of how revenue changes over time.
+Presents monthly revenue performance and highlights changes in sales over the analysis period.
 
 ### Dashboard 2 – Country Revenue Dashboard
 
-Compares revenue across countries, including:
-- Top 10 countries overall.
-- Top 10 international countries excluding the UK.
+Explores geographical sales performance through:
+
+- Top 10 countries by revenue, including the UK.
+- Top 10 international countries by revenue, excluding the UK.
 
 ### Dashboard 3 – Sales Performance Dashboard
 
-Combines four visualizations:
+Combines four visualizations to provide an overview of product, customer and time-based sales performance:
 
 - Top 10 Products by Revenue.
 - Top 10 Customers by Revenue.
 - Revenue by Weekday.
 - Hourly Sales Pattern.
 
-The dashboards use calculated revenue fields and a valid-sale filter to exclude cancelled transactions and invalid quantity or price records.
+The Tableau dashboards use calculated revenue fields and filters to exclude cancelled transactions and records with invalid quantities or prices.
 
-**Note:** The Python workflow additionally removes exact duplicate records. Tableau uses the original Excel source with the valid-sale filter, so some revenue totals may differ slightly between the two tools.
+**Data consistency note:** Python removes 5,268 exact duplicate records during preprocessing, whereas Tableau uses the original Excel dataset with valid-sale filters. Therefore, revenue totals may differ slightly between the two platforms.
 
 ## 7. Key Business Insights
 
-The analysis revealed several interesting patterns:
+The analysis revealed several patterns in the retail business:
 
-**Monthly Revenue**
-- November 2011 recorded the highest monthly revenue, approximately £1.50 million.
-- December 2011 contains only records through December 9, so it represents a partial month.
+### Monthly Revenue
 
-**Country Performance**
-- The United Kingdom contributes the largest share of overall revenue.
-- The Netherlands and EIRE are among the leading international markets.
+- November 2011 recorded the highest monthly revenue, at approximately £1.50 million.
+- December 2011 contains records only through December 9, making it a partial month rather than a complete monthly comparison.
 
-**Weekday Performance**
-- Thursday recorded the highest revenue among weekdays.
-- Saturday had no recorded sales activity in the dataset.
+### Country Performance
 
-**Hourly Sales**
-- Sales activity is concentrated primarily between 9 AM and 5 PM.
+- The United Kingdom generated the largest share of overall revenue.
+- The Netherlands and EIRE were among the leading international markets.
+
+### Weekday Performance
+
+- Thursday recorded the highest revenue among the weekdays.
+- No sales activity was recorded on Saturdays in the dataset.
+
+### Hourly Sales
+
+- Sales activity was concentrated primarily between 9 AM and 5 PM.
 - Revenue peaked around 12 PM.
 
-**Product Performance**
-- Regency Cakestand 3 Tier was the highest-revenue product in the Python product analysis.
-- Several decorative and household products also contributed significantly to revenue.
+### Product Performance
 
-**Customer Performance**
-- Customer revenue varies considerably, with a small number of high-value customers contributing substantial revenue.
+- Regency Cakestand 3 Tier was the highest-revenue product in the Python product analysis.
+- Decorative and household products accounted for significant contributions to revenue.
+
+### Customer Performance
+
+- Customer revenue varied considerably.
+- A relatively small group of high-value customers contributed substantial revenue.
 
 ## 8. Project Structure
 
@@ -194,78 +202,76 @@ CodeAlpha_DataVisualization/
 │   ├── CodeAlpha_DataVisualization.twb
 │   └── CodeAlpha_DataVisualization.twbx
 │
-└── README.md
+├── README.md
 └── .gitignore
 ```
 
-The outputs folder also contains the interactive HTML visualizations and their preview images.
+The `outputs` directory contains exported Python visualizations, interactive HTML charts and Tableau dashboard preview images.
 
-## 9. How to Run the Project
+## 9. Running the Project
+
+The analysis can be reproduced locally using the Jupyter Notebook.
 
 ### Prerequisites
 
-- Python installed.
-- Visual Studio Code or another Jupyter-compatible environment.
-- Required Python libraries.
+- Python
+- Jupyter Notebook
+- Required Python libraries
 
-### Step 1 – Clone the repository
+### Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/yuvaneshsenthil2008-code/CodeAlpha_DataVisualization.git
 ```
 
-### Step 2 – Navigate to the project
+### Navigate to the project directory
 
 ```bash
 cd CodeAlpha_DataVisualization
 ```
 
-### Step 3 – Create and activate a virtual environment
+### Create and activate a virtual environment
 
-**Windows PowerShell:**
+For Windows PowerShell:
 
 ```powershell
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 ```
 
-### Step 4 – Install dependencies
+### Install the required libraries
 
 ```bash
 pip install pandas numpy matplotlib seaborn plotly openpyxl jupyter ipykernel
 ```
 
-### Step 5 – Open the notebook
+### Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-Open:
+Open `notebooks/online_retail_visualization.ipynb` and execute the cells sequentially.
 
-`notebooks/online_retail_visualization.ipynb`
-
-Run the notebook cells sequentially to reproduce the analysis and visualizations.
-
-**Note:** Place the original dataset in the `data/` directory before running the notebook.
+**Dataset requirement:** Download the original Online Retail dataset from the UCI Machine Learning Repository and place `Online Retail.xlsx` inside the `data/` directory before running the notebook.
 
 ## 10. Learning Outcomes
 
-Through this project, I gained practical experience in:
+This project provided practical experience in:
 
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Identifying sales and customer trends.
-- Creating static and interactive visualizations.
-- Developing multi-chart Tableau dashboards.
-- Communicating analytical findings through data storytelling.
-- Organizing and managing a data analytics project using Git and GitHub.
+- Cleaning and preprocessing real-world transactional data.
+- Performing Exploratory Data Analysis using Python.
+- Analysing sales, customer and product performance.
+- Creating static and interactive data visualizations.
+- Developing multi-chart dashboards using Tableau.
+- Identifying business patterns and communicating findings through data storytelling.
+- Organizing and managing an analytics project using Git and GitHub.
 
 ## 11. Acknowledgements
 
 - **CodeAlpha** – Data Analytics Internship.
 - **UCI Machine Learning Repository** – Online Retail Dataset.
-- **Python, Pandas, Matplotlib, Seaborn and Plotly** – Data analysis and visualization tools.
+- **Python Ecosystem** – Pandas, NumPy, Matplotlib, Seaborn and Plotly.
 - **Tableau Public** – Interactive dashboard development.
 
 ---
@@ -273,4 +279,4 @@ Through this project, I gained practical experience in:
 **Project:** CodeAlpha Data Analytics Internship – Task 3  
 **Domain:** Data Analytics & Visualization  
 **Tools:** Python, Tableau, Jupyter Notebook  
-**Repository:** CodeAlpha_DataVisualization
+**Repository:** [CodeAlpha_DataVisualization](https://github.com/yuvaneshsenthil2008-code/CodeAlpha_DataVisualization)
